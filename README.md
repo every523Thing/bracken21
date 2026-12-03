@@ -1,7 +1,7 @@
 # Three.js models from prompt images
 
 Each prompt image starts with differently focused drafts from the competition witness. Renders are compared with the
-image, and full rewrites are written as an ordered list of parts until one module is returned within the limits.
+image, and full rewrites follow an ordered list of parts and a photo-matching checklist until one module is returned.
 
 Entry point: `main.py` -> `async generate(image, seed, witness) -> str | None`. The plan is in `miner404/versions.py`.
 
