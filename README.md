@@ -1,7 +1,7 @@
 # Three.js models from prompt images
 
 Each prompt image gets one Three.js draft through the competition witness, which is rendered, compared with the image
-and refined over seventeen gated rounds, ending with small detail patches, before one module is returned.
+and refined over up to nineteen gated rounds, ending with small detail patches, before one module is returned.
 
 Entry point: `main.py` -> `async generate(image, seed, witness) -> str | None`. The plan is in `miner404/versions.py`.
 
